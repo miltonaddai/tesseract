@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌕</text></svg>" />
+  <title>Tesseract: Lunar Mining</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="top">
+    <b>TESSERACT</b> <span class="dim">Sector Mare-7 · simulated ledger</span>
+    <span class="pill">Credits <b id="credits">0</b></span>
+    <span class="pill" id="balanced">Ledger ✓</span>
+  </div>
+  <div id="panel">
+    <h3>Plot</h3>
+    <div id="plotInfo" class="dim">Click a plot on the surface.</div>
+    <div id="actions"></div>
+    <h3>Cargo hold</h3>
+    <table id="cargo"></table>
+    <h3>Leaderboard</h3>
+    <ol id="board"></ol>
+  </div>
+  <div id="ledger"><h3>Ledger (latest)</h3><div id="txs"></div></div>
+  <div id="legend"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

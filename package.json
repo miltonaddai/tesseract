@@ -1,0 +1,25 @@
+{
+  "name": "tesseract",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "packageManager": "yarn@1.22.22",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c cyan,magenta \"yarn workspace @tesseract/server dev\" \"yarn workspace @tesseract/web dev\"",
+    "start": "yarn workspace @tesseract/server start",
+    "build": "yarn workspace @tesseract/web build",
+    "typecheck": "yarn workspace @tesseract/shared typecheck && yarn workspace @tesseract/server typecheck && yarn workspace @tesseract/web typecheck",
+    "test": "yarn workspace @tesseract/shared test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
